@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
+    <title>SQL CRUD Tutorial</title>
+</head>
+<body>
+    <header>
+            <h1>SQL CRUD Tutorial</h1>
+            <p><h4>Learn Database Operation</h4></p>
+        </header>
+
+     <div class="container">
+        <nav class="buttonsnadi">
+            <button onclick="showSection('intro')" class="nav-btn active"><span>Introduction</span></button>
+            <button onclick="showSection('create')" class="nav-btn">CREATE <span>Operation</span></button>
+            <button onclick="showSection('read')" class="nav-btn">READ <span>Operation</span></button>
+            <button onclick="showSection('update')" class="nav-btn">UPDATE <span>Operation</span></button>
+            <button onclick="showSection('delete')" class="nav-btn">DELETE <span>Operation</span></button>
+        </nav>
+
+        <main class="content">
+            <div id="intro" class="tab-content">
+                <h2>Welcome to SQL CRUD TUTORIAL</h2>
+                <p>CRUD stands for Create, Read, Update, and Delete, representing the four fundamental operations used to interact with a database. These actions allow a system to add new information, retrieve existing data, modify records, and remove them entirely.</p> 
+                    <p class="click">Click a specific SQL Operation that you want to learn. Enjoy!</p>
+            </div>
+
+            <div id="create" class="tab-content" style="display:none;">
+                <h2>CREATE OPERATION(INSERT)</h2>
+                <p>The Create operation is the starting point of the data lifecycle, where new information is added to a system's storage. In a database context, this typically involves using the <code>INSERT INTO</code> command to add a completely new row into a table. </p>
+                <div class="code-block">
+                    <code>INSERT INTO tablename (name, age) VALUES (value_1, value_2);</code>
+                </div>
+                <h5>Breakdown of the Command<h5>
+                <ul>
+                    <li><b>INSERT INTO tablename:</b> This first part tells the database exactly which table you want to target for the new data.</li>
+                     <li>​<b>COLUMNS(name, age):</b> These are the specific columns (fields) where you want the new information to be stored. By listing them in parentheses, you are defining the structure for the data that follows</li>
+                     <li><b>VALUES:</b> This keyword acts as a bridge, signaling that the actual data points are about to be provided. It tells the system to take the following inputs and map them to the columns you previously listed.</li>
+                     <li>​<b>(value_1, value_2):</b> These are the actual pieces of information, such as "Jaylyn" and "20," that will be saved in the row. The order here must perfectly match the order of the columns listed earlier to ensure the right data goes into the right place.</li>
+                </ul>
+                    <p>|•This is how you use the sql command for create(insert)</p>
+                    <img src="create.jpg" alt="no img." height="100px" width="200px">
+                    <p>|•output of the first image</p>
+                    <img src="createoutput.jpg" alt="no img." height="100px" width="200px">
+            </div>
+
+            <div id="read" class="tab-content" style="display:none;">
+                <h2>READ OPERATION(SELECT)</h2>
+                <p>The Read function is the most common action in any information system because it allows users to view stored data without changing or deleting it. It acts as a bridge between the stored data and the user interface, ensuring that information is accessible whenever it is needed.</p>
+                <div class="code-block">
+                    <code>SELECT * FROM tablename;</code>
+                </div>
+                <h5>Breakdown of the Command<h5>
+                    <ul>
+                         <li><b>SELECT:</b> This is the primary keyword that tells the database you want to retrieve or "fetch" data from its storage.</li>
+                         <li>​<b>* (The Asterisk):</b> This symbol is a wildcard that means "all columns"; it tells the database to grab every piece of information available in a row.</li>
+                         <li><b>FROM:</b> This keyword acts as a pointer, specifying the exact source where the database should look for the requested information.</li>
+                         <li><b>tablename:</b> This is the placeholder for the specific table you want to access, which you would replace with the actual name of your data table.</li>
+                    </ul>
+                    <p>|•This is how you use the sql command for select</p>
+                    <img src="select.jpg" alt="no img." height="100px" width="200px">
+                    <p>|•output of the first image</p>
+                    <img src="selectoutput.jpg" alt="no img." height="100px" width="200px">
+            </div>
+
+            <div id="update" class="tab-content" style="display:none;">
+                <h3>UPDATE OPERATION(UPDATE)</h3>
+                <p>​The Update operation is designed to modify existing records within a database without creating entirely new entries. It uses the UPDATE command followed by SET to specify which columns should be changed and what the new values will be. A WHERE clause is almost always included to pinpoint the exact record that needs modification, such as a specific user ID.</p>
+                <div class="code-block">
+                    <code>UPDATE tablename SET columns = "value_1" WHERE condition;</code>
+                </div>
+                <h5>Breakdown of the Command<h5>
+                    <ul>
+                        <li><b>UPDATE tablename:</b> Specifies the exact table where the data resides.</li>
+                        <li><b>SET column1 = value1:</b> Defines the new data that will replace the old information in those specific fields.</li>
+                        <li><b>WHERE condition:</b> This is the most critical part; it tells the database exactly which row to change (e.g., WHERE id = 1)</li>
+                    </ul>
+                    <p>|•This is how you use the sql command for update</p>
+                    <img src="update.jpg" alt="no img." height="100px" width="200px">
+                    <p>|•output of the first image</p>
+                    <img src="updateoutput.jpg" alt="no img." height="100px" width="200px">
+            </div>
+
+            <div id="delete" class="tab-content" style="display:none;">
+                <h3>DELETE OPERATION(DELETE)</h3>
+                <p>The Delete operation is the final function used to permanently remove unwanted or obsolete records from a system. It utilizes the DELETE command to clear out specific rows, which helps maintain data hygiene and saves storage space.</p>
+                <div class="code-block">
+                    <code>DELETE FROM tablename WHERE condition;</code>
+                </div>
+                 <h5>Breakdown of the Command<h5>
+                    <ul>
+                        <li><b>DELETE FROM:</b> Tells the database that you intend to remove data from the following source.</li>
+                        <li><b>tablename:</b> Identifies the specific table from which the record will be pulled or deleted.</li>
+                        <li><b>WHERE condition:</b> Specifies which record(s) should be removed (e.g., WHERE username = 'jaylyn').</li>
+                    </ul>
+                     <p>|•This is how you use the sql command for delete</p>
+                    <img src="delete.jpg" alt="no img." height="100px" width="200px">
+                    <p>|•output of the first image</p>
+                    <img src="deleteoutput.jpg" alt="no img." height="100px" width="200px">
+            </div>
+                     <footer><b>NAME:</b> Jaylyn Araneta
+                         <b>COURSE:</b> BSIS 2-C   ,
+                         <b>DATE:</b> March 29, 2026</footer>
+        </main>
+    </div>
+
+    <script>
+    function showSection(sectionId) {
+      
+        const allSections = document.querySelectorAll('.tab-content');
+        allSections.forEach(section => {
+            section.style.display = 'none';
+        });
+
+ 
+        document.getElementById(sectionId).style.display = 'block';
+
+ 
+        const allButtons = document.querySelectorAll('.nav-btn');
+        allButtons.forEach(btn => btn.classList.remove('active'));
+  
+        event.currentTarget.classList.add('active');
+    }
+    </script>
+</body>
+</html>

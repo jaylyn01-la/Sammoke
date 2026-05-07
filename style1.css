@@ -1,0 +1,80 @@
+body{
+    font-family: Arial, sans-serif;
+    background: darkslategrey;
+    color: white;
+    margin: 5px;
+    padding: 0px;
+    align-items: flex-start;
+}
+.container{
+    gap: 20px;
+    align-items: flex-start;
+    display: flex;
+    padding: 20px;
+}
+footer{
+    background: gainsboro;
+    border: 1px solid darkslategrey;
+color: black;
+    border-top: 3px solid mediumaquamarine;
+}
+.buttonsnadi {
+    display: flex;
+    flex-direction: column;
+    width: 100px; 
+    border-bottom: none; 
+    border-right: 2px solid #ddd; 
+    padding-right: 5px;
+}
+
+.buttonsnadi button {
+    margin-bottom: 20px;  
+    text-align: left; 
+    padding: 15px;
+    border-bottom: 2px solid gray; 
+}
+
+.buttonsnadi button:hover {
+    background: mediumaquamarine;
+    color: darkslategrey;
+    padding-left: 20px; 
+}
+
+header {
+    margin-bottom:20px;
+    border-bottom: 2px solid mediumaquamarine;
+    padding-bottom: 5px;
+    text-align: center;
+}
+
+.code-block {
+    background: black;
+    padding: 15px;
+    border-radius: 5px;
+    font-family: monospace;
+    margin: 10px 0;
+    border-left: 4px solid ;
+    border-bottom: 4px solid;
+}
+li b {
+    color: mediumaquamarine; /* A nice mint green for keywords */
+    font-family: monospace;
+}
+.click{
+    color: burlywood;
+}
+h1{
+    color: gold;
+}
+h2{
+    color: mediumaquamarine;
+}
+h3{
+    color: mediumaquamarine;
+}
+h4{
+    border: 2px solid lightyellow; 
+}
+img {
+    border: 2px solid mediumaquamarine;
+}
